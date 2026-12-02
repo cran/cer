@@ -1,7 +1,7 @@
-66ee04b3e7fff40d8597663615b02c75 *DESCRIPTION
+038c80c2d49e14b3c0acdcbf31e5ca97 *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 918593d3297e2f496fe5a13b4bab073a *NAMESPACE
-b716965f57e49110ef5eb3bcb3fbf1c2 *NEWS.md
+8f0766857020031050df5538b2c413bf *NEWS.md
 c41bd78cc17d120c3a3c15e4805a7f5c *R/accu.R
 8cf1d1706ff3208773f11789ed20cd93 *R/accu_integrity.R
 c7bf65ce664d1d5b72a9d41a787a7f0f *R/cache.R
@@ -9,14 +9,14 @@ a0ffef8f2554e91a7f7ef9913b287503 *R/cer-package.R
 6965bd2a416a7f07ee7521c949831f14 *R/cer_tbl.R
 1504653163b280fb32261c8dc9e8814d *R/cite.R
 4c889d7a0b908fdbc9f02e9520301992 *R/env.R
-c955f083268e20120ca91d6dc7913569 *R/http.R
+79314e96f4677685646277460ebfaf74 *R/http.R
 039cb3583fd74acd5118d6c04d414be5 *R/integrity.R
 1286598d5bd4796007fc55f325b3f570 *R/interop.R
 a5dfff98cd37969db0ab9d7a937127a9 *R/legislative.R
 6b011861a604033159fb924fcaaf0874 *R/lret_sres.R
 525ab13eec7d8c9fa2cc6dba1f390679 *R/manifest.R
 8875dbcc01445abd4f342e4d76725c79 *R/nger_scope.R
-15525ec3c663392fef62ad10e7f5a573 *R/qcmr.R
+76ec4f9fb99d883d3bc2584456437a0f *R/qcmr.R
 65fd44a0b0130b9ccdf9d5923eb9401c *R/reconcile.R
 c5d7d64b530a1e343403c465f8931608 *R/safeguard.R
 67fd39a9e63669f5911e7a3850809713 *R/safeguard_reform.R
@@ -96,7 +96,7 @@ c9c429efc21205a44ee931c08db1af8e *tests/testthat/test-accu.R
 0f5e4506b5ef931f793094238a2a40b2 *tests/testthat/test-lret_sres.R
 6ee2d5a7351dbeecd0679d95b61196d7 *tests/testthat/test-manifest.R
 f55f8923a2e5de230dfa03d6a3ed181d *tests/testthat/test-parsing-robustness.R
-b4035f4900c22121e8adcec6e750962a *tests/testthat/test-qcmr.R
+4b97a3ece6f9da6c7cda28ee26007d19 *tests/testthat/test-qcmr.R
 55b2ddc6fdce5be5dc0de29af90b999d *tests/testthat/test-reconcile.R
 6d0070471529589432a8bdb091e724e2 *tests/testthat/test-safeguard-reform.R
 22ed6c07665bf7bb61c6c231641dbc8e *tests/testthat/test-safeguard.R

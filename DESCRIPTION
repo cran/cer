@@ -1,6 +1,6 @@
 Package: cer
 Title: Download and Tidy Australian Clean Energy Regulator Data
-Version: 0.2.0
+Version: 0.2.1
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Fetch Australian Clean Energy Regulator data on carbon
@@ -37,8 +37,8 @@ URL: https://charlescoverdale.github.io/cer/,
 BugReports: https://github.com/charlescoverdale/cer/issues
 Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-11-01 14:08:36 UTC; charlescoverdale
+Packaged: 2026-12-02 19:53:23 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-01 23:20:08 UTC
+Date/Publication: 2026-12-02 20:50:09 UTC
